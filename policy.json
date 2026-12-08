@@ -1,0 +1,25 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowGroupMembersState",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": [
+          "arn:aws:iam::637423347045:root",
+          "arn:aws:iam::524503425439:root"
+        ]
+      },
+      "Action": [
+        "s3:ListBucket",
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:DeleteObject"
+      ],
+      "Resource": [
+        "arn:aws:s3:::tfstate-aziz-groupe-2026",
+        "arn:aws:s3:::tfstate-aziz-groupe-2026/*"
+      ]
+    }
+  ]
+}
